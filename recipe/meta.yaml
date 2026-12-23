@@ -1,13 +1,13 @@
 {% set name = "quart-cors" %}
-{% set version = "0.8.0" %}
+{% set version = "0.9.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/quart_cors-{{ version }}.tar.gz
-  sha256: ac32c4931da6fba944e9e2d3f856f2db4fd82e3fb905a09646086780c221a118
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/quart_cors-{{ version }}.tar.gz
+  sha256: c6d58f1aeb43c23c3eff77210d05c64f39280330ed0a0bbb7fd7b3043f4645f3
 
 build:
   noarch: python
